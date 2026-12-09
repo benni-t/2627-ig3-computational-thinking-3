@@ -99,7 +99,7 @@ const punkte = computed(() =>
         }"
         @click="ausgewaehlt = ort.name"
       >
-        {{ ort.name }} – {{ ort.km.toFixed(1) }} km
+        {{ ort.name }} – {{ Math.round(ort.km) }} km
       </li>
     </ol>
   </div>
